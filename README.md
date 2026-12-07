@@ -75,7 +75,7 @@ The lab consists of three virtual machines:
 
 ## Project Status
 
-Completed – Basic lab deployment, firewall configuration, connectivity testing, and packet analysis.
+Completed – Basic lab deployment, firewall configuration, connectivity testing and packet analysis.
 
 ## Author
 
