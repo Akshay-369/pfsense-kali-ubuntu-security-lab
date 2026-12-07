@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project demonstrates a practical network security lab built using VMware Workstation. It integrates pfSense as a firewall, Kali Linux as a security testing machine, and Ubuntu Linux for network monitoring and packet analysis.
+This project demonstrates a practical network security lab built using VMware Workstation. It integrates pfSense as a firewall, Kali Linux as a security testing machinenand Ubuntu Linux for network monitoring and packet analysis.
 
-The objective was to understand firewall configuration, network communication, NAT, traffic monitoring, and basic network security concepts through hands-on implementation.
+The objective was to understand firewall configuration, network communication, NAT, traffic monitoring and basic network security concepts through hands-on implementation.
 
 ## Lab Environment
 
