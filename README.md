@@ -73,6 +73,27 @@ The lab consists of three virtual machines:
 - Troubleshooting connectivity issues.
 - Understanding firewall logs and connection states.
 
+## Project Screenshots
+
+### 1. pfSense Firewall Dashboard
+
+![pfSense Dashboard](screenshots/Pfsense.png)
+
+### 2. pfSense Firewall Rules
+
+![pfSense Firewall Rules](screenshots/Pfsense_Firewall_Rules.png)
+
+### 3. Kali Linux IP Configuration
+
+![Kali Linux IP Configuration](screenshots/Kali_ip.png)
+
+### 4. Ubuntu Wireshark Packet Capture
+
+![Ubuntu Wireshark](screenshots/Ubuntu%20Wireshark.png)
+
+![Ubuntu Wireshark - Additional Capture](screenshots/Ubuntu%20Wireshark%2001.png)
+
+
 ## Project Status
 
 Completed – Basic lab deployment, firewall configuration, connectivity testing and packet analysis.
