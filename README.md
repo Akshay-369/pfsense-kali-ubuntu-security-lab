@@ -77,11 +77,11 @@ The lab consists of three virtual machines:
 
 ### 1. pfSense Firewall Dashboard
 
-![pfSense Dashboard](screenshots/Pfsense.png)
+![pfSense Dashboard](screenshots/PFsense.png)
 
 ### 2. pfSense Firewall Rules
 
-![pfSense Firewall Rules](screenshots/Pfsense_Firewall_Rules.png)
+![pfSense Firewall Rules](screenshots/PFsense_Firewall_Rules.png)
 
 ### 3. Kali Linux IP Configuration
 
